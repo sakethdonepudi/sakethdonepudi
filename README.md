@@ -44,11 +44,3 @@
     <img src="https://github-readme-stats.vercel.app/api?username=sakethdonepudi&amp;show_icons=true&amp;hide_border=true&amp;bg_color=080B16&amp;title_color=9DBBFF&amp;text_color=DDE6FF&amp;icon_color=FF7141" width="420" alt="Saketh’s GitHub stats">
   </p>
 </details>
-
-<details>
-  <summary>How the animation works</summary>
-
-  A C++ ray tracer draws the chrome knot. JavaScript and Canvas add the orbiting lights, and FFmpeg packs 100 frames into a four-second WebP loop. The terminal, project illustrations and tool icons use SVG and CSS, with icons from Simple Icons.
-</details>
-
-<p align="center"><sub>currently somewhere between <code>it works</code> and <code>why does it work?</code></sub></p>
