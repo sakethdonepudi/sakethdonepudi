@@ -1,35 +1,29 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sakethdonepudi/sakethdonepudi/main/assets/still.webp">
+    <img src="./assets/hero.webp" width="100%" alt="नमस्ते, world. Saketh Donepudi, aka bhoomshanker. AI, full stack, Web3 and whatever’s next. A chrome knot spins in orbit.">
+  </picture>
+</p>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sakethdonepudi/sakethdonepudi/main/assets/terminal-mobile.svg">
+    <img src="./assets/terminal.svg" width="100%" alt="root@bhoomshanker:~$ whoami — part-time developer. full-time curious. professionally breaking things to understand them.">
+  </picture>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=1100&color=51B4F2&center=true&vCenter=true&width=550&height=55&lines=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C+world.;aka+bhoomshanker.;less+talk.+more+build.;still+figuring+it+out..." alt="Typing animation"/>
+<p align="center"><em>some ideas become projects. others become 3&nbsp;AM problems.</em></p>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/saketh-donepudi-b8a634214/"><img src="./assets/linkedin.svg" width="136" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/sakethdonepudi"><img src="./assets/github.svg" width="116" alt="GitHub"></a>
+</p>
 
-```text
-root@bhoomshanker:~$ whoami
+<details align="center">
+  <summary>GitHub stats</summary>
+  <p align="center">
+    <a href="https://github.com/sakethdonepudi?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=sakethdonepudi&amp;show_icons=true&amp;hide_border=true&amp;bg_color=080B16&amp;title_color=9DBBFF&amp;text_color=DDE6FF&amp;icon_color=FF7141" width="420" alt="Saketh’s GitHub stats — view repositories"></a>
+  </p>
+</details>
 
-  part-time developer.
-  full-time curious.
-  professionally breaking things to understand them.
-```
-
-**`AI` · `FULL STACK` · `WEB3` · `WHATEVER'S NEXT`**
-
-<br/>
-
-*some ideas become projects. others become 3 AM problems.*
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=sakethdonepudi&show_icons=true&hide_border=true&bg_color=00000000&title_color=51B4F2&text_color=888888&icon_color=51B4F2" width="420" alt="GitHub Stats"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/saketh-donepudi-b8a634214/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=51B4F2" /></a>
-<a href="https://github.com/sakethdonepudi"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<sub>currently somewhere between <code>it works</code> and <code>why does it work?</code></sub>
-
-</div>
+<p align="center"><sub>currently somewhere between <code>it works</code> and <code>why does it work?</code></sub></p>

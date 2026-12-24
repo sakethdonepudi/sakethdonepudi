@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="275" viewBox="0 0 600 275" role="img" aria-labelledby="title">
+<title id="title">root@bhoomshanker:~$ whoami — part-time developer. full-time curious. professionally breaking things to understand them.</title>
+<style>
+text{font:25px 'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#e0eaff}
+@keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes sweep{to{stroke-dashoffset:-520}}
+@media(prefers-reduced-motion:no-preference){
+#l1{animation:type .55s steps(20) .2s backwards}
+#l2{animation:type .55s steps(18) .85s backwards}
+#l3{animation:type 0.85s steps(30) 1.5s backwards}
+#l4{animation:type .55s steps(18) 2.4s backwards}
+#cursor{animation:blink 1s step-end infinite}
+.glint{animation:sweep 4.2s linear infinite}
+}
+</style>
+<defs>
+<clipPath id="c1"><rect id="l1" width="303" height="36" y="-28"/></clipPath>
+<clipPath id="c2"><rect id="l2" width="274" height="36" y="-28"/></clipPath>
+<clipPath id="c3"><rect id="l3" width="462" height="36" y="-28"/></clipPath>
+<linearGradient id="haze"><stop stop-color="#070911"/><stop offset=".62" stop-color="#080b14"/><stop offset="1" stop-color="#0d1431"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#101734"/><stop offset=".26" stop-color="#6887ff"/><stop offset=".54" stop-color="#b0deff"/><stop offset=".84" stop-color="#527bff"/><stop offset="1" stop-color="#151f48"/></linearGradient>
+<clipPath id="edge"><rect width="600" height="275" rx="20"/></clipPath>
+<clipPath id="c4"><rect id="l4" width="275" height="36" y="-28"/></clipPath></defs>
+<rect width="600" height="275" rx="20" fill="url(#haze)"/>
+<g transform="translate(32 55)">
+<text textLength="407" lengthAdjust="spacingAndGlyphs"><tspan fill="#89bcff">root@bhoomshanker</tspan><tspan fill="#ff7649">:~$</tspan> whoami</text>
+<rect id="cursor" x="417" y="-20" width="13" height="23" fill="#ff602f"/>
+<g transform="translate(0 52)" clip-path="url(#c1)"><text textLength="300" lengthAdjust="spacingAndGlyphs">part-time developer.</text></g>
+<g transform="translate(0 92)" clip-path="url(#c2)"><text textLength="270" lengthAdjust="spacingAndGlyphs">full-time curious.</text></g>
+<g transform="translate(0 132)" clip-path="url(#c3)"><text textLength="450" lengthAdjust="spacingAndGlyphs">professionally breaking things</text></g>
+<g transform="translate(0 172)" clip-path="url(#c4)"><text textLength="270" lengthAdjust="spacingAndGlyphs">to understand them.</text></g>
+</g>
+<circle cx="516" cy="46" r="6" fill="#ff663a"/><circle cx="538" cy="46" r="6" fill="#91acff"/><circle cx="560" cy="46" r="6" fill="#c7deff"/></svg>
